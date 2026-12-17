@@ -1,5 +1,5 @@
 ---
-name: ak-sbx-sync-from-pr
+name: sbx-sync-from-pr
 description: Sync the commits of one or more GitHub PRs into sandbox branches sbx-* (one sync branch and one PR per repo) by cherry-picking, skipping commits the sandbox already has, and resolving conflicts with a sandbox-first policy. Use when PR changes (merged or open) must be put on an area sandbox such as sbx-ai to test, or when the user gives PR URLs and asks to sync them to sbx or a sandbox.
 ---
 

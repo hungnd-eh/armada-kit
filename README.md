@@ -6,7 +6,11 @@ Claude Code plugin with skills and tools for Armada and agentic workflows.
 
 | Skill | Purpose |
 |-------|---------|
-| `ak-sbx-sync-from-pr` | Sync commits of GitHub PRs into a sandbox branch (`sbx-*`) by cherry-picking, one sync branch and one PR per repo. |
+| `sbx-sync-from-pr` | Sync commits of GitHub PRs into a sandbox branch (`sbx-*`) by cherry-picking, one sync branch and one PR per repo. |
+| `check-pr-release-progress` | Show how far a merged employment-hero PR has moved through the release pipeline. |
+| `check-staging-deployment` | Poll staging deployment status for an app until a commit is deployed or 20 minutes pass. |
+| `db-index-review` | Review a PR that adds, changes or removes a Postgres index. |
+| `migration-log-lookup` | Trace what happened to a Rails migration on staging or production, using Datadog logs. |
 
 ## Install
 
@@ -14,10 +18,17 @@ In Claude Code:
 
 ```
 /plugin marketplace add git@github.com:hungnd-eh/armada-kit.git
-/plugin install armada-kit
+/plugin install ak
 ```
 
-Invoke a skill with its plugin prefix, for example `/armada-kit:ak-sbx-sync-from-pr`.
+Invoke a skill with its plugin prefix, for example `/ak:sbx-sync-from-pr`.
+
+## Prerequisites
+
+- `gh` CLI, logged in with access to the Thinkei org (`check-pr-release-progress`, `check-staging-deployment`, `db-index-review`, `sbx-sync-from-pr`).
+- Datadog MCP server (`migration-log-lookup`).
+- `heroclistag` on PATH (`check-staging-deployment`).
+- Claude Code `/loop` (`check-staging-deployment`).
 
 ## Layout
 
