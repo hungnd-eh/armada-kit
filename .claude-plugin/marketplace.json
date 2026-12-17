@@ -1,0 +1,13 @@
+{
+  "name": "armada-kit",
+  "description": "Armada skills and tools",
+  "owner": {
+    "name": "Nguyen Dong Hung"
+  },
+  "plugins": [
+    {
+      "name": "armada-kit",
+      "source": "./"
+    }
+  ]
+}

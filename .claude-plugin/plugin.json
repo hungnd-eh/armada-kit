@@ -1,0 +1,16 @@
+{
+  "name": "armada-kit",
+  "version": "0.1.0",
+  "author": {
+    "name": "Nguyen Dong Hung"
+  },
+  "description": "Skills and tools for Armada and agentic workflows.",
+  "keywords": [
+    "armada",
+    "agentic",
+    "sandbox",
+    "sync"
+  ],
+  "homepage": "https://github.com/hungnd-eh/armada-kit",
+  "repository": "https://github.com/hungnd-eh/armada-kit"
+}
