@@ -11,6 +11,7 @@ Claude Code plugin with skills and tools for Armada and agentic workflows.
 | `check-staging-deployment` | Poll staging deployment status for an app until a commit is deployed or 20 minutes pass. |
 | `db-index-review` | Review a PR that adds, changes or removes a Postgres index. |
 | `migration-log-lookup` | Trace what happened to a Rails migration on staging or production, using Datadog logs. |
+| `debug-sentry-issue` | Diagnose a Sentry error or SIGTERM alert in the employment-hero monolith and stop before any code change. |
 
 ## Install
 
