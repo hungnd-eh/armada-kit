@@ -12,6 +12,7 @@ Claude Code plugin with skills and tools for Armada and agentic workflows.
 | `db-index-review` | Review a PR that adds, changes or removes a Postgres index. |
 | `migration-log-lookup` | Trace what happened to a Rails migration on staging or production, using Datadog logs. |
 | `debug-sentry-issue` | Diagnose a Sentry error or SIGTERM alert in the employment-hero monolith and stop before any code change. |
+| `architect-prereview` | Pre-review an employment-hero PR against the architect checklist and draft the PR description answers. |
 
 ## Install
 
@@ -26,7 +27,7 @@ Invoke a skill with its plugin prefix, for example `/ak:sbx-sync-from-pr`.
 
 ## Prerequisites
 
-- `gh` CLI, logged in with access to the Thinkei org (`check-pr-release-progress`, `check-staging-deployment`, `db-index-review`, `sbx-sync-from-pr`).
+- `gh` CLI, logged in with access to the Thinkei org (`check-pr-release-progress`, `check-staging-deployment`, `db-index-review`, `sbx-sync-from-pr`, `architect-prereview`).
 - Datadog MCP server (`migration-log-lookup`).
 - `heroclistag` on PATH (`check-staging-deployment`).
 - Claude Code `/loop` (`check-staging-deployment`).
