@@ -7,7 +7,7 @@ Claude Code plugin with skills and tools for Armada and agentic workflows.
 | Skill | Purpose |
 |-------|---------|
 | `sbx-sync-from-pr` | Sync commits of GitHub PRs into a sandbox branch (`sbx-*`) by cherry-picking, one sync branch and one PR per repo. |
-| `check-pr-release-progress` | Show how far a merged employment-hero PR has moved through the release pipeline. |
+| `check-pr-release-progress` | Show how far merged employment-hero (BE) and frontend-core (FE) PRs have moved to production. Accepts several PR URLs. |
 | `check-staging-deployment` | Poll staging deployment status for an app until a commit is deployed or 20 minutes pass. |
 | `db-index-review` | Review a PR that adds, changes or removes a Postgres index. |
 | `migration-log-lookup` | Trace what happened to a Rails migration on staging or production, using Datadog logs. |
